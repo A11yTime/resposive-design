@@ -1,0 +1,17 @@
+/* Extra small: mobile first */
+@media (min-width: 480px) { ... }
+
+/* Small: large phones / small tablets */
+@media (min-width: 640px) { ... }
+
+/* Medium: tablets */
+@media (min-width: 768px) { ... }
+
+/* Large: laptops / desktops */
+@media (min-width: 1024px) { ... }
+
+/* XL: large desktops */
+@media (min-width: 1280px) { ... }
+
+/* XXL: 4K displays */
+@media (min-width: 1536px) { ... }

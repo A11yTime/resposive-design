@@ -1,0 +1,60 @@
+/* Base styles (Mobile-first approach) */
+body {
+    font-family: sans-serif;
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8;
+  }
+  
+  .container {
+    max-width: 100%;
+    padding: 16px;
+    background: white;
+  }
+  
+  /* Styles for devices 375px and up (generally mobile) */
+  @media (min-width: 375px) {
+    .container {
+      padding: 20px;
+      font-size: 16px;
+    }
+  }
+  
+  /* Styles for devices 768px and up (tablets) */
+  @media (min-width: 768px) {
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 24px;
+      font-size: 17px;
+    }
+  
+    h1 {
+      font-size: 2rem;
+    }
+  
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+  }
+  
+  /* Styles for devices 1024px and up (laptops/desktops) */
+  @media (min-width: 1024px) {
+    .container {
+      max-width: 960px;
+      padding: 32px;
+      font-size: 18px;
+    }
+  
+    h1 {
+      font-size: 2.5rem;
+    }
+  
+    .grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  
